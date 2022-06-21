@@ -1,1 +1,1 @@
-Welcome to the API-Doc-Portfolio wiki!
+API Documentation samples generated for various reasons. 
