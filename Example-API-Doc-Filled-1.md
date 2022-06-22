@@ -3,7 +3,7 @@ Posts a sound file to a specified user profile
 
 ## URL
 
-POST https://api.soundboost/profile/sound
+POST https://api.soundboost.com/profile/sound
 
 ## Headers
 
