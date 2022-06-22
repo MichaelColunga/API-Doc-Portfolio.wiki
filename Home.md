@@ -1,1 +1,1 @@
-API Documentation samples generated for various reasons. 
+API Documentation samples and templates. 
