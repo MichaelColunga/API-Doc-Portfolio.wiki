@@ -1,4 +1,5 @@
-# Post a Sound File to a User Profile
+# Post a Sound File to a User Profile  
+Posts a sound file to a specified user profile
 
 ## URL
 
