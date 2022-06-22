@@ -50,12 +50,12 @@ Accept: application/json
 &nbsp;&nbsp;&nbsp;"soundFiles": [   
 &nbsp;&nbsp;&nbsp;&nbsp;{  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"id": 23456,   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"url": "https://api.sounddate.com/profile/sound/23456.mp3",   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"url": "https://api.soundboost.com/profile/sound/23456.mp3",   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"length": 11.2  
 &nbsp;&nbsp;&nbsp;&nbsp;},   
 &nbsp;&nbsp;&nbsp;&nbsp;{   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"id": 24559,   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"url": "https://api.sounddate.com/profile/sound/24559.mp3",   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"url": "https://api.soundboost.com/profile/sound/24559.mp3",   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"length": 19.8  
 &nbsp;&nbsp;&nbsp;&nbsp;}  
 &nbsp;&nbsp;&nbsp;]  
